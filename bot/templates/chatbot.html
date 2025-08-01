@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container my-5">
+    <h2 class="text-center mb-4">University Chatbot</h2>
+    <div class="card">
+        <div class="card-body">
+            <div id="chatArea" class="chat-area mb-3">
+                <!-- Chat messages and buttons will appear here -->
+            </div>
+            <div class="input-group">
+                <input type="text" id="userInput" class="form-control" placeholder="Type a message..."
+                    autocomplete="off">
+                <div class="input-group-append">
+                    <button class="btn btn-primary" onclick="sendMessage()">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function sendMessage() {
+        var inputField = document.getElementById("userInput");
+        var chatArea = document.getElementById("chatArea");
+        var userInput = inputField.value;
+
+        // Display user message
+        var userMessageDiv = document.createElement("div");
+        userMessageDiv.className = "text-right mb-2";
+        userMessageDiv.innerHTML = `<strong>You:</strong> ${userInput}`;
+        chatArea.appendChild(userMessageDiv);
+
+        // Clear the input field
+        inputField.value = "";
+
+        // Send the message to the server and get the response
+        var xhr = new XMLHttpRequest();
+        xhr.open("POST", "/chatbot/", true); // Make sure the URL matches your view's URL
+        xhr.setRequestHeader("Content-Type", "application/json");
+        xhr.setRequestHeader("X-CSRFToken", getCookie("csrftoken")); // Include CSRF token
+        xhr.onload = function () {
+            if (xhr.status === 200) {
+                var response = JSON.parse(xhr.responseText);
+                var botMessageDiv = document.createElement("div");
+                botMessageDiv.className = "text-left mb-2";
+                botMessageDiv.innerHTML = `<strong>Bot:</strong> ${response.response}`;
+                chatArea.appendChild(botMessageDiv);
+
+                // If links are provided by the bot, display them as buttons
+                if (response.links && response.links.length > 0) {
+                    response.links.forEach(function (link) {
+                        var linkButton = document.createElement("a");
+                        linkButton.setAttribute("href", link.url);
+                        linkButton.setAttribute("target", "_blank");
+                        linkButton.className = "btn btn-link";
+                        linkButton.innerHTML = link.title;
+                        chatArea.appendChild(linkButton);
+                    });
+                }
+            }
+        };
+        xhr.send(JSON.stringify({ message: userInput }));
+    }
+
+    // Function to get the CSRF token
+    function getCookie(name) {
+        var cookieValue = null;
+        if (document.cookie && document.cookie !== '') {
+            var cookies = document.cookie.split(';');
+            for (var i = 0; i < cookies.length; i++) {
+                var cookie = jQuery.trim(cookies[i]);
+                if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                    cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                    break;
+                }
+            }
+        }
+        return cookieValue;
+    }
+</script>
+{% endblock %}

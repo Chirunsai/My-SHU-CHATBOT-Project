@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container mt-5">
+    <h2>Update Profile</h2>
+    <div class="form-group mt-3">
+        {% if messages %}
+        <div class="messages">
+            {% for message in messages %}
+    
+            <div class="alert {{ message.tags }}"> {{ message }}</div>
+    
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="form-group">
+            <label for="first_name">User Name:</label>
+            <input type="text" class="form-control" id="first_name" name="username" value="{{ user.username }}"
+                required>
+        </div>
+        <div class="form-group">
+            <label for="last_name">Email:</label>
+            <input type="text" class="form-control" id="last_name" name="email" value="{{ user.email }}"
+                required>
+        </div>
+        <!-- If you have more fields, continue in the same manner -->
+
+        <!-- For a profile picture, you can display the current picture and then allow the user to upload a new one if they want -->      
+
+        <div class="mt-3">
+            <button type="submit" class="btn btn-primary">Update</button>
+            <a href="{% url 'change_password' %}" class="btn btn-secondary">Change Password</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

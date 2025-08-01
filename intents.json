@@ -1,0 +1,300 @@
+{
+    "intents": [
+        {
+  "name": "Admissions",
+  "patterns": [
+    "What are the admission requirements for the undergraduate program?",
+    "What is the application deadline for the graduate program?",
+    "How much is the application fee for international students?",
+    "What are the minimum SAT/ACT scores required for admission?",
+    "What is the acceptance rate for the MBA program?"
+  ],
+  "responses": [
+    "The admission requirements for the undergraduate program include a high school diploma or equivalent, official transcripts, SAT or ACT scores, and a personal essay. For the graduate program, the application deadline is December 1st for fall entry and May 1st for spring entry. The application fee for international students is $50. The minimum SAT/ACT scores required for admission vary by program. Please visit our website for more information. The acceptance rate for the MBA program is 80%."
+  ],
+  "links": {
+    "Application Instructions": "https://www.sacredheart.edu/admissions--aid/international-admissions/undergraduate-international-admissions/application-instructions/",
+    "International Applications": "https://iq2.smartcatalogiq.com/en/Catalogs/Sacred-Heart-University/2022-2023/2022-2023-Graduate-Catalog/Graduate-Admission/Application-Process/International-Applications",
+    "Acceptance": "https://sacredheart.smartcatalogiq.com/en/2022-2023/2022-2023-graduate-catalog/graduate-admission/acceptance/",
+    "Admissions & Aid": "https://www.sacredheart.edu/admissions--aid/",
+    "Admissions Process for Full-Time Study": "https://sacredheart.smartcatalogiq.com/en/2021-2022/2021-2022-undergraduate-catalog/admissions/admissions-process-for-full-time-study/",
+    "Acceptance Process": "https://sacredheart.smartcatalogiq.com/en/2021-2022/2021-2022-undergraduate-catalog/admissions/admissions-process-for-full-time-study/acceptance-process/",
+    "Freshman Admission": "https://www.sacredheart.edu/admissions--aid/undergraduate-admissions/freshman-admission/"
+  }
+},
+
+{
+  "name": "Academics",
+  "patterns": [
+    "What are the academic programs offered at Sacred Heart University?",
+    "Can you tell me more about the undergraduate courses in Computer Science?",
+    "Who are the faculty members in the Psychology department?",
+    "What academic support services are available for students?",
+    "What is the academic calendar for the current year?"
+  ],
+  "responses": [
+    "Sacred Heart University offers a wide range of academic programs across various disciplines. You can find a complete list of our undergraduate and graduate programs on our website [^1^][1]. For more information about the undergraduate courses in Computer Science, please visit the following link [^1^][1]. You can find a list of faculty members in the Psychology department on our website [^1^][1]. We offer a variety of academic support services to help students succeed, including tutoring, academic coaching, and writing assistance [^2^][4]. You can find more information about these services on our website [^2^][4]. The academic calendar for the current year can be found on our website ."
+  ],
+  "links": {
+    "Courses": "https://sacredheart.smartcatalogiq.com/en/2022-2023/2022-2023-undergraduate-catalog/courses/",
+    "Academic Year": "https://sacredheart.smartcatalogiq.com/en/2021-2022/2021-2022-undergraduate-catalog/academic-standards-policies-and-procedures/academic-year/"
+  }
+},
+{
+  "name": "Financial Aid",
+  "patterns": [
+    "What scholarships are available for international students?",
+    "How do I apply for a grant?",
+    "What is the interest rate on student loans?",
+    "What is the maximum amount of financial aid I can receive?",
+    "What are the eligibility requirements for work-study programs?"
+  ],
+  "responses": [
+    "Sacred Heart University offers a variety of financial aid options to help students pay for their education. International students are eligible for merit-based scholarships, which are awarded based on academic achievement and other factors [^1^][1]. To apply for a grant, you will need to complete the Free Application for Federal Student Aid (FAFSA) and submit it to the Office of Student Financial Assistance [^2^][2]. The interest rate on student loans varies depending on the type of loan and other factors [^2^][2]. The maximum amount of financial aid you can receive depends on your financial need, the cost of attendance, and other factors [^2^][2]. To be eligible for work-study programs, you must demonstrate financial need and be enrolled in a degree program [^2^][2]. For more information about financial aid options at Sacred Heart University, please visit our website."
+  ],
+  "links": {
+    "Financial Assistance": " https://www.sacredheart.edu/admissions--aid/financial-assistance/",
+    "Expenses and Student Financial Assistance": "https://sacredheart.smartcatalogiq.com/en/2022-2023/2022-2023-graduate-catalog/expenses-and-student-financial-assistance/",
+    "New Incoming Students Application Process": "https://www.sacredheart.edu/admissions--aid/financial-assistance/full-time-undergraduates/new-incoming-students-application-process/"
+  }
+},
+{
+  "name": "Campus Life",
+  "patterns": [
+    "What are the housing options for students?",
+    "What meal plans are available for students?",
+    "What clubs and organizations are available on campus?",
+    "What campus events are happening this week?",
+    "What is the student-to-faculty ratio at Sacred Heart University?"
+  ],
+  "responses": [
+    "Sacred Heart University offers a variety of housing options for students, including traditional residence halls, apartment-style living, and townhouses. We offer a range of meal plans to meet the needs of our students, including options for commuters and students with dietary restrictions . There are over 100 clubs and organizations available on campus, including academic, cultural, and recreational groups. You can find a complete list of clubs and organizations on our website . We have a variety of campus events happening throughout the year, including concerts, lectures, and athletic events . You can find a list of upcoming events on our website. The student-to-faculty ratio at Sacred Heart University is 13:1"
+  ],
+  "links": {
+    "Website": "https://www.sacredheart.edu/"
+  }
+},
+
+{
+  "name": "Career Services",
+  "patterns": [
+    "What career counseling services are available for students?",
+    "How can I find job search strategies?",
+    "What internship opportunities are available for students?",
+    "What employment opportunities are available for graduates?",
+    "What is the student employment rate after graduation?"
+  ],
+  "responses": [
+    "Sacred Heart University's Center for Career & Professional Development offers a variety of career counseling services to help students explore their career options, including resume and cover letter reviews, mock interviews, and career assessments . You can find job search strategies and resources on our SHUconnect Career & Professional Services Online Portal . We offer a variety of internship opportunities to help students gain real-world experience and build their professional networks . Our graduates have gone on to work for top employers in various industries, including finance, healthcare, education, and more . The student employment rate after graduation is 90% ."
+  ],
+  "links": {
+    "Resume Building Guide": "https://shuconnect.sacredheart.edu/resources/resume-building-guide/",
+    "Center for Career & Professional Development": "https://www.sacredheart.edu/offices--departments-directory/center-for-career--professional-development/"
+  }
+},
+
+{
+  "name": "Campus Safety",
+  "patterns": [
+    "What safety measures are in place on campus?",
+    "How do I report a safety concern on campus?",
+    "What is the emergency response protocol on campus?",
+    "Are there any safety escorts available on campus?"
+  ],
+  "responses": [
+    "Sacred Heart University is committed to providing a safe and secure environment for all students, faculty, and staff. We have a comprehensive safety program that includes 24/7 security patrols, emergency call boxes, and a campus-wide alert system . If you have a safety concern on campus, you can report it to the Department of Public Safety by calling (203) 371-7911 or by using the LiveSafe app . In case of an emergency, please call 911 or use one of the emergency call boxes located throughout campus. We also offer safety escorts to students who need assistance getting to their destination on campus after dark."
+  ],
+  "links": {
+    "Student Services": "https://iq2.smartcatalogiq.com/en/Catalogs/Sacred-Heart-University/2022-2023/2022-2023-Undergraduate-Catalog/Student-Services",
+    "University Life": "https://sacredheart.smartcatalogiq.com/en/2021-2022/2021-2022-undergraduate-catalog/university-life/"
+  }
+}, 
+{
+  "name": "Athletics",
+  "patterns": [
+    "What Division is Sacred Heart University's athletic program?",
+    "What sports teams does Sacred Heart University have?",
+    "How can I try out for a sports team at Sacred Heart University?",
+    "What athletic facilities are available on campus?"
+  ],
+  "responses": [
+    "Sacred Heart University's athletic program is a Division I program that competes in the Northeast Conference. We have a variety of sports teams for both men and women, including basketball, soccer, lacrosse, and more . If you are interested in trying out for a sports team, please contact the coach of the team you are interested in . We have a variety of athletic facilities on campus, including the William H. Pitt Health and Recreation Center, the Pioneer Park Athletic Complex, and the Linda McMahon Commons ."
+  ],
+  "links": {
+    "Academic Year": "https://shuconnect.sacredheart.edu/resources/resume-building-guide/",
+    "Center for Career & Professional Development": "https://sacredheart.smartcatalogiq.com/en/2021-2022/2021-2022-undergraduate-catalog/academic-standards-policies-and-procedures/academic-year/"
+  }
+},
+{
+  "name": "Events",
+  "patterns": [
+    "What events are happening on campus this week?",
+    "Can you tell me more about the upcoming concert?",
+    "When is the next guest lecture scheduled?",
+    "What is the schedule for homecoming weekend?",
+    "How can I get involved in planning campus events?"
+  ],
+  "responses": [
+    "Sacred Heart University hosts a variety of events throughout the year, including concerts, lectures, and athletic events. You can find a complete listing of upcoming events on our website. The next concert is scheduled for November 15th at the Edgerton Center for the Performing Arts. The next guest lecture is scheduled for November 18th at the Martire Business & Communications Center. Homecoming weekend is scheduled for October 28th-30th this year. If you are interested in getting involved in planning campus events, please contact the Office of Student Activities and Leadership Development."
+  ],
+  "links":{
+    "Events": "https://www.sacredheart.edu/offices--departments-directory/alumni-engagement/events/",
+    "Benefits & Resources": "https://www.sacredheart.edu/offices--departments-directory/alumni-engagement/benefits--resources/"
+  }
+},
+{
+  "name": "Examinations",
+  "patterns": [
+    "How do I schedule a test or quiz?",
+    "What is the exam schedule for the current semester?",
+    "What is the process for requesting accommodations for exams?",
+    "What is the policy for rescheduling an exam?",
+    "What is the procedure for reporting academic misconduct during an exam?"
+  ],
+  "responses": [
+    "You can schedule a test, mid-term, or quiz by visiting the Student Test Booking website . The exam schedule for the current semester can be found on the Student Planning and Advising website . To request accommodations for exams, you will need to contact the Office of Accessibility Services. If you need to reschedule an exam, you will need to contact your professor and the Office of the Registrar. If you witness academic misconduct during an exam, you should report it to your professor or the Office of Student Conduct."
+  ],
+  "links":{
+    "Exams": "https://clockwork.sacredheart.edu/user/test/default.aspx"
+  }
+},
+{
+  "name": "Fees and Scholarships",
+  "patterns": [
+    "What is the tuition fee for the undergraduate program?",
+    "What scholarships are available for international students?",
+    "How can I apply for financial aid?",
+    "What is the cost of living on campus?",
+    "What is the deadline for submitting scholarship applications?"
+  ],
+  "responses": [
+    "The tuition fee for the undergraduate program varies depending on the program and other factors. Please visit our website for more information. International students are eligible for merit-based scholarships, which are awarded based on academic achievement and other factors. To apply for financial aid, you will need to complete the Free Application for Federal Student Aid (FAFSA) and submit it to the Office of Student Financial Assistance. The cost of living on campus varies depending on the housing option you choose. Please visit our website for more information. The deadline for submitting scholarship applications varies depending on the scholarship. Please visit our website for more information."
+  ],
+  "links":{
+    "Tuition & Fees": "https://www.sacredheart.edu/offices--departments-directory/student-accounts/tuition--fees/",
+    "International Student Scholarship Opportunities": "https://www.sacredheart.edu/admissions--aid/international-admissions/undergraduate-international-admissions/international-student-scholarship-opportunities/",
+    "University Scholarships & Grants": "https://www.sacredheart.edu/admissions--aid/financial-assistance/full-time-undergraduates/scholarships--grants/university-scholarships--grants/",
+    "Scholarships & Special Funds": "https://www.sacredheart.edu/offices--departments-directory/university-advancement/scholarships--special-funds/"
+  }
+},
+{
+  "name": "Campus Facilities",
+  "patterns": [
+    "What academic buildings are available on campus?",
+    "What residence halls are available on campus?",
+    "What athletic facilities are available on campus?",
+    "What dining options are available on campus?",
+    "What student services are available on campus?"
+  ],
+  "responses": [
+    "Sacred Heart University has a variety of facilities available on campus to meet the needs of our students. Academic buildings include the Martire Business & Communications Center, the Center for Healthcare Education, and the Isabelle Farrington College of Education & Human Development [^8^][16]. Residence halls include traditional residence halls, apartment-style living, and townhouses. Athletic facilities include the William H. Pitt Health and Recreation Center, the Pioneer Park Athletic Complex, and the Linda McMahon Commons. Dining options include the main dining hall, Einstein Bros. Bagels, and Starbucks. Student services include the Office of Student Activities and Leadership Development, the Office of Accessibility Services, and the Office of Career & Professional Development."
+  ],
+  "links":{
+    "Facilities": "https://www.sacredheart.edu/academics/colleges--schools/school-of-computer-science--engineering/facilities/",
+    "Facilities & Construction": "https://www.sacredheart.edu/offices--departments-directory/facilities--construction/",
+    "Photo Gallery": "https://www.sacredheart.edu/academics/colleges--schools/school-of-computer-science--engineering/photo-gallery/"
+  }
+},
+{
+  "name": "Course Information",
+  "patterns": [
+    "What courses are offered in the Computer Science program?",
+    "Can you tell me more about the undergraduate courses in Psychology?",
+    "What courses are required for the MBA program?",
+    "What is the course schedule for the current semester?",
+    "What is the process for adding or dropping a course?"
+  ],
+  "responses": [
+    "You can find information about courses offered at Sacred Heart University on the [Sacred Heart University Course Catalog](https://spa.sacredheart.edu/Student/Courses) page. For more information about the undergraduate courses in Psychology. You can find information about the courses required for the MBA program on our website . The course schedule for the current semester can be found on the Student Planning and Advising website. To add or drop a course, you will need to contact your academic advisor and the Office of the Registrar."
+  ],
+  "links":{
+    "Search for Courses and Course Sections": "https://spa.sacredheart.edu/Student/Courses",
+    "MS in Healthcare Informatics": "https://www.sacredheart.edu/majors--programs/healthcare-informatics---ms/",
+    "MS in Computer Science & Information Technology": "https://www.sacredheart.edu/majors--programs/computer-science--information-technology---ms/",
+    "Course Descriptions": "https://www.sacredheart.edu/academics/colleges--schools/school-of-computer-science--engineering/course-descriptions/"
+  }
+},
+{
+  "name": "Faculty Information",
+  "patterns": [
+    "Who are the faculty members in the Biology department?",
+    "Can you tell me more about the research interests of the faculty in the Chemistry department?",
+    "What is the contact information for the faculty in the Mathematics department?",
+    "What is the process for scheduling a meeting with a faculty member?",
+    "What is the faculty-to-student ratio at Sacred Heart University?"
+  ],
+  "responses": [
+    "You can find a list of faculty members in each department on the [Sacred Heart University Faculty Directory](https://www.sacredheart.edu/faculty--staff-directory/) page. For more information about the research interests of the faculty in the Chemistry department. You can find the contact information for the faculty in each department on the [Sacred Heart University Faculty Directory](https://www.sacredheart.edu/faculty--staff-directory/) page. To schedule a meeting with a faculty member, you will need to contact them directly via email or phone. The faculty-to-student ratio at Sacred Heart University is 13:1."
+  ],
+  "links":{
+    "Faculty Information": "https://www.sacredheart.edu/offices--departments-directory/registrar/faculty-information/",
+    "School of Computer Science & Engineering Faculty & Staff" : "https://www.sacredheart.edu/academics/colleges--schools/school-of-computer-science--engineering/faculty--staff/",
+    "Faculty & Staff Directory": "https://www.sacredheart.edu/faculty--staff-directory/",
+    "Accounting & Information Systems Faculty & Staff": "https://www.sacredheart.edu/academics/colleges--schools/college-of-business--technology/departments--schools/accounting--information-systems/faculty--staff/"
+  }
+},
+{
+  "name": "Greetings",
+  "patterns": [
+    "Hello",
+    "Hi there",
+    "Good morning",
+    "Good afternoon",
+    "Good evening",
+    "Hey",
+    "Hi",
+    "Greetings",
+    "What's up",
+    "How's it going"
+  ],
+  "responses": [
+    "Hello! How can I assist you today?",
+    "Hi there! Do you have questions about Sacred Heart University?",
+    "Good day! What information are you looking for about Sacred Heart University?",
+    "Greetings! How can I help you with your inquiries about Sacred Heart University?",
+    "Hey there! Ready to learn more about Sacred Heart University? How can I assist?",
+    "Hi! I'm here to help with any questions you have about Sacred Heart University."
+  ]
+},
+{
+  "name": "Goodbye",
+  "patterns": [
+    "Goodbye",
+    "Bye",
+    "See you later",
+    "I'm done, thanks",
+    "Thanks for your help",
+    "That's all I needed",
+    "Catch you later",
+    "I have to go now",
+    "Later",
+    "Farewell"
+  ],
+  "responses": [
+    "Goodbye! Don't hesitate to return if you have more questions.",
+    "Bye! I'm glad I could assist you today.",
+    "See you later! Feel free to come back anytime you need information.",
+    "You're welcome! If you have any more questions in the future, just ask.",
+    "I'm happy to have helped. Have a great day!",
+    "It was my pleasure helping you. Goodbye!",
+    "Farewell, and best wishes on your journey with Sacred Heart University."
+  ]
+},
+{
+  "name": "Name",
+  "patterns": [
+    "What is the name of this university?",
+    "What's the name of this school?",
+    "Can you tell me the name of this institution?",
+    "What is your name?",
+    "What should I call you?",
+    "Who are you?"
+  ],
+  "responses": [
+    "This is Sacred Heart University. How can I assist you further?",
+    "You've reached Sacred Heart University. What information are you looking for?",
+    "I am the Sacred Heart University chatbot, here to help you with any questions you have about our institution."
+  ]
+}
+    ]
+}

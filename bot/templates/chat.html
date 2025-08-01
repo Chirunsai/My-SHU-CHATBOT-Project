@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<style>
+    #link-area button {
+        display: block;
+        /* Make buttons block level so they span the full width */
+        width: 100%;
+        margin-bottom: 0.5rem;
+        /* Add space between buttons */
+    }
+</style>
+
+
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-6 offset-md-3">
+            <h1 class="text-center mb-4">Chat with our Bot</h1>
+            <form id="chat-form" method="post">
+                {% csrf_token %}
+                <div class="md-form">
+                    <input type="text" id="message-input" name="message" class="form-control"
+                        placeholder="Type your message...">
+                    <button type="submit" class="btn btn-primary btn-block">Send</button>
+                </div>
+            </form>
+            <div id="response-area" class="alert alert-primary" role="alert"></div>
+            <div id="link-area" class="mt-2">
+                <!-- Buttons will be added here by the JavaScript below -->
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Include jQuery for AJAX functionality -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(function () {
+            $('#chat-form').on('submit', function (event) {
+                event.preventDefault();
+                var userInput = $('#message-input').val();
+                $.ajax({
+                    url: '/chat/',
+                    data: {
+                        'message': userInput,
+                        'csrfmiddlewaretoken': $('input[name=csrfmiddlewaretoken]').val()
+                    },
+                    type: 'post',
+                    dataType: 'json',
+                    success: function (data) {
+                        $('#response-area').text(data.response);
+                        $('#link-area').empty(); // Clear previous links
+                        // Add new links if they are present in the response
+                        if (data.links.length > 0) {
+                            data.links.forEach(function (link) {
+                                $('#link-area').append(
+                                    `<a href="${link.url}" target="_blank"><button class="btn btn-outline-primary">${link.title}</button></a>`
+                                );
+                            });
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+{% endblock %}
